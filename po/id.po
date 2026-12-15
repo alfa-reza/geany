@@ -4,14 +4,15 @@
 # Fajar Wahyu <fajarwahyuabdillah@gmail.com>, 2012.
 # Samsul Ma'arif <mail@samsul.web.id>, 2014, 2015, 2017, 2020.
 # Bervianto Leo Pratama <bervianto.leo@gmail.com>, 2016.
+# Faturahman Alfareza <alfareza.dv@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Geany 2.0\n"
 "Report-Msgid-Bugs-To: https://github.com/geany/geany/issues\n"
 "POT-Creation-Date: 2025-06-09 22:11+0200\n"
-"PO-Revision-Date: 2020-10-01 11:02+0700\n"
-"Last-Translator: Samsul Maarif <mail@samsul.web.id>\n"
+"PO-Revision-Date: 2026-12-15 23:42+0700\n"
+"Last-Translator: Faturahman Alfareza <alfareza.dv@gmail.com>\n"
 "Language-Team: Indonesian\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +34,7 @@ msgstr "Sebuah IDE yang cepat dan ringan menggunakan GTK+"
 
 #: geany.desktop.in:13
 msgid "Text;Editor;"
-msgstr "Text;Editor"
+msgstr "Teks;Editor;"
 
 #: data/geany.glade:130
 msgid "_Toolbar Preferences"
@@ -310,18 +311,14 @@ msgstr ""
 "lompat ke baris, dan VTE."
 
 #: data/geany.glade:1317
-#, fuzzy
 msgid "Use platform-native file dialogs"
-msgstr "Gunakan Dialog asli Windows"
+msgstr "Gunakan dialog berkas bawaan platform"
 
 #: data/geany.glade:1321
-#, fuzzy
 msgid ""
 "Defines whether to use the platform-native file dialogs or the GTK default "
 "dialogs"
-msgstr ""
-"Menentukan apakah menggunakan dialog model windos atau model dialog bawaan "
-"GTK"
+msgstr "Menentukan apakah akan menggunakan dialog berkas bawaan platform atau dialog bawaan GTK"
 
 #: data/geany.glade:1339 data/geany.glade:2006 data/geany.glade:4825
 msgid "<b>Miscellaneous</b>"
@@ -540,15 +537,15 @@ msgstr "Berganti ke dokumen terakhir setelah menutup tab"
 
 #: data/geany.glade:2214
 msgid "Set limit on visible characters in tab label."
-msgstr ""
+msgstr "Atur batas karakter yang terlihat pada label tab."
 
 #: data/geany.glade:2215
 msgid "Tab label length:"
-msgstr ""
+msgstr "Panjang label tab:"
 
 #: data/geany.glade:2227
 msgid "Characters to be visible on the tab label of the file."
-msgstr ""
+msgstr "Jumlah karakter yang terlihat pada label tab berkas."
 
 #: data/geany.glade:2255
 msgid "<b>Editor tabs</b>"
@@ -646,7 +643,7 @@ msgstr ""
 
 #: data/geany.glade:2869
 msgid "\"Smart\" home key"
-msgstr "\"Smart\" home key"
+msgstr "Tombol Home \"cerdas\""
 
 #: data/geany.glade:2873
 msgid ""
@@ -714,7 +711,7 @@ msgstr ""
 
 #: data/geany.glade:2971 data/geany.glade:9216
 msgid "Line breaking column:"
-msgstr "Line breaking column:"
+msgstr "Kolom pemenggalan baris:"
 
 #: data/geany.glade:3012
 msgid "Comment toggle marker:"
@@ -734,7 +731,7 @@ msgstr "<b>Fitur</b>"
 
 #: data/geany.glade:3078 data/geany.glade:9363 plugins/saveactions.c:1484
 msgid "Disabled"
-msgstr "Di-non-aktifkan"
+msgstr "Dinonaktifkan"
 
 #: data/geany.glade:3082
 msgid "Do not show virtual spaces"
@@ -847,15 +844,14 @@ msgstr ""
 "Menekan tab/shift-tab indents/unindents ketimbang menyisipkan karakter tab"
 
 #: data/geany.glade:3419
-#, fuzzy
 msgid "_Backspace key unindents"
-msgstr "Tombol _tab indentasi"
+msgstr "Tombol _Backspace mengurangi indentasi"
 
 #: data/geany.glade:3423
 msgid ""
 "With the cursor in the indentation, pressing backspace unindents instead of "
 "deleting one character"
-msgstr ""
+msgstr "Saat kursor berada di indentasi, menekan Backspace akan mengurangi indentasi, bukan menghapus satu karakter"
 
 #: data/geany.glade:3441
 msgid "<b>Indentation</b>"
@@ -956,10 +952,7 @@ msgid ""
 "Minimal delay (in milliseconds) between two automatic updates of the symbol "
 "list. Note that a too short delay may have performance impact, especially "
 "with large files. A delay of 0 disables real-time updates."
-msgstr ""
-"Minimal delay (in milliseconds) between two automatic updates of the symbol "
-"list. Note that a too short delay may have performance impact, especially "
-"with large berkas. A delay of 0 disables real-time updates."
+msgstr "Jeda minimum (dalam milidetik) antara dua pembaruan otomatis daftar simbol. Perhatikan bahwa jeda yang terlalu singkat dapat memengaruhi kinerja, terutama pada berkas besar. Jeda 0 menonaktifkan pembaruan real-time."
 
 #: data/geany.glade:3738 data/geany.glade:9298
 msgid "<b>Completions</b>"
@@ -1052,15 +1045,14 @@ msgstr ""
 "tanda panah"
 
 #: data/geany.glade:3963
-#, fuzzy
 msgid "Show only non-default line endings"
-msgstr "Tampilkan perwakilan akhir baris"
+msgstr "Hanya tampilkan akhir baris non-bawaan"
 
 #: data/geany.glade:3967
 msgid ""
 "Shows line ending characters only when they differ from the file default "
 "line ending character"
-msgstr ""
+msgstr "Menampilkan karakter akhir baris hanya jika berbeda dari karakter akhir baris bawaan berkas"
 
 #: data/geany.glade:3976
 msgid "Show line endings"
@@ -1171,19 +1163,16 @@ msgid "<b>Long line marker</b>"
 msgstr "<b>Penanda baris panjang</b>"
 
 #: data/geany.glade:4302
-#, fuzzy
 msgid "Show in markers margin"
-msgstr "Tampilkan penanda margin"
+msgstr "Tampilkan di margin penanda"
 
 #: data/geany.glade:4316
-#, fuzzy
 msgid "Show as underline indicators"
-msgstr "Menggunakan suatu simbol untuk menandai akhir baris"
+msgstr "Tampilkan sebagai indikator garis bawah"
 
 #: data/geany.glade:4336
-#, fuzzy
 msgid "<b>Change History</b>"
-msgstr "<b>Diubah:</b>"
+msgstr "<b>Riwayat Perubahan</b>"
 
 #: data/geany.glade:4356
 msgid "Display"
@@ -1323,9 +1312,8 @@ msgstr ""
 "favorit Anda"
 
 #: data/geany.glade:4945
-#, fuzzy
 msgid "System default"
-msgstr "S_istem standar"
+msgstr "Bawaan sistem"
 
 #: data/geany.glade:5001
 msgid "Grep:"
@@ -1410,36 +1398,27 @@ msgid "Date & time:"
 msgstr "Tanggal & waktu:"
 
 #: data/geany.glade:5419
-#, fuzzy
 msgid ""
 "Specify a format for the {datetime} wildcard. For a list of available "
 "conversion specifiers see https://docs.gtk.org/glib/"
 "method.DateTime.format.html."
-msgstr ""
-"Menentukan format tampilan untuk {datetime} wildcard. Anda dapat memakai "
-"specifier konversi apapun yang digunakan pula oleh fungsi strftime ANSI C."
+msgstr "Tentukan format untuk wildcard {datetime}. Untuk daftar penentu konversi yang tersedia, lihat https://docs.gtk.org/glib/method.DateTime.format.html."
 
 #: data/geany.glade:5435
-#, fuzzy
 msgid ""
 "Specify a format for the {year} wildcard. For a list of available conversion "
 "specifiers see https://docs.gtk.org/glib/method.DateTime.format.html."
-msgstr ""
-"Menentukan format tampilan untuk {year} wildcard. Anda dapat memakai "
-"specifier konversi apapun yang digunakan pula oleh fungsi strftime ANSI C."
+msgstr "Tentukan format untuk wildcard {year}. Untuk daftar penentu konversi yang tersedia, lihat https://docs.gtk.org/glib/method.DateTime.format.html."
 
 #: data/geany.glade:5451
-#, fuzzy
 msgid ""
 "Specify a format for the {date} wildcard. For a list of available conversion "
 "specifiers see https://docs.gtk.org/glib/method.DateTime.format.html."
-msgstr ""
-"Menentukan format tampilan untuk {date} wildcard. Anda dapat memakai "
-"specifier konversi apapun yang digunakan pula oleh fungsi strftime ANSI C."
+msgstr "Tentukan format untuk wildcard {date}. Untuk daftar penentu konversi yang tersedia, lihat https://docs.gtk.org/glib/method.DateTime.format.html."
 
 #: data/geany.glade:5478
 msgid "<b>Template data</b>"
-msgstr "<b>Template data</b>"
+msgstr "<b>Data templat</b>"
 
 #: data/geany.glade:5498 src/prefs.c:1711
 msgid "Templates"
@@ -1474,6 +1453,15 @@ msgid ""
 "<tt>%d</tt> if there are no project open.\n"
 "• <tt>%%</tt>: a literal <tt>%</tt> character."
 msgstr ""
+"Perintah untuk mencetak berkas.\n"
+"\n"
+"Placeholder yang didukung:\n"
+"• <tt>%d</tt>: direktori yang berisi berkas.\n"
+"• <tt>%e</tt>: nama berkas tanpa jalur maupun ekstensi.\n"
+"• <tt>%f</tt>: nama berkas tanpa jalur.\n"
+"• <tt>%l</tt>: nomor baris saat ini dalam berkas, dimulai dari 1.\n"
+"• <tt>%p</tt>: direktori proyek saat ini, atau sama dengan <tt>%d</tt> jika tidak ada proyek yang terbuka.\n"
+"• <tt>%%</tt>: karakter <tt>%</tt> literal."
 
 #: data/geany.glade:5714
 msgid "Use an external command for printing"
@@ -1526,15 +1514,11 @@ msgid "Date format:"
 msgstr "Format tanggal:"
 
 #: data/geany.glade:5848 src/printing.c:279
-#, fuzzy
 msgid ""
 "Specify a format for the date and time stamp which is added to the page "
 "header on each page. For a list of available conversion specifiers see "
 "https://docs.gtk.org/glib/method.DateTime.format.html."
-msgstr ""
-"Menentukan format tanggal dan waktu yang akan ditambahkan di setiap header "
-"halaman. Anda dapat menggunakan specifier konversi apapun yang digunakan "
-"pula oleh fungsi strftime ANSI C."
+msgstr "Tentukan format stempel tanggal dan waktu yang ditambahkan ke header setiap halaman. Untuk daftar penentu konversi yang tersedia, lihat https://docs.gtk.org/glib/method.DateTime.format.html."
 
 #: data/geany.glade:5883
 msgid "Use native GTK printing"
@@ -1570,7 +1554,7 @@ msgstr "Warna latar belakang:"
 
 #: data/geany.glade:6013
 msgid "Scrollback lines:"
-msgstr "Scrollback lines:"
+msgstr "Baris riwayat gulir:"
 
 #: data/geany.glade:6028
 msgid "Shell:"
@@ -1789,9 +1773,8 @@ msgid "_Send Selection to Terminal"
 msgstr "_Kirim Seleksi ke Terminal"
 
 #: data/geany.glade:6930 src/keybindings.c:509
-#, fuzzy
 msgid "_Join Lines"
-msgstr "Gabungkan baris"
+msgstr "Ga_bungkan Baris"
 
 #: data/geany.glade:6939 src/keybindings.c:506
 msgid "_Reflow Lines/Block"
@@ -1855,7 +1838,7 @@ msgstr "Cari Se_belumnya"
 
 #: data/geany.glade:7266 src/symbols.c:2268
 msgid "Find in F_iles..."
-msgstr "Cari di F_ile..."
+msgstr "Cari di Be_rkas..."
 
 #: data/geany.glade:7277
 msgid "_Replace..."
@@ -1887,7 +1870,7 @@ msgstr "Cari Seleksi _Selanjutnya"
 
 #: data/geany.glade:7377 src/keybindings.c:544
 msgid "Find Pre_vious Selection"
-msgstr "Cari Seleksi Sei_belumnya"
+msgstr "Cari Seleksi Se_belumnya"
 
 #: data/geany.glade:7416 src/keybindings.c:561
 msgid "_Mark All"
@@ -1951,11 +1934,11 @@ msgstr "Tampilkan Side_bar"
 
 #: data/geany.glade:7635
 msgid "_Document"
-msgstr "_Dokument"
+msgstr "_Dokumen"
 
 #: data/geany.glade:7644
 msgid "_Line Wrapping"
-msgstr "_Lipet Baris"
+msgstr "Bun_gkus Baris"
 
 #: data/geany.glade:7654
 msgid "Line _Breaking"
@@ -2087,7 +2070,7 @@ msgstr "_Baru..."
 
 #: data/geany.glade:8065
 msgid "New from _Folder..."
-msgstr ""
+msgstr "Baru dari _Folder..."
 
 #: data/geany.glade:8089
 msgid "_Recent Projects"
@@ -2162,24 +2145,20 @@ msgid "_Donate..."
 msgstr "_Donasi..."
 
 #: data/geany.glade:8361
-#, fuzzy
 msgid ""
 "Filter the symbol list using the entered text. Separate multiple filters "
 "with a space."
-msgstr ""
-"Saring berkas Anda dengan wildcard. Pisahkan beberapa pola dengan spasi."
+msgstr "Filter daftar simbol menggunakan teks yang dimasukkan. Pisahkan beberapa filter dengan spasi."
 
 #: data/geany.glade:8403 src/sidebar.c:115 src/tagmanager/tm_parser.c:1426
 msgid "Symbols"
 msgstr "Simbol"
 
 #: data/geany.glade:8417
-#, fuzzy
 msgid ""
 "Filter the document list using the entered text. Separate multiple filters "
 "with a space."
-msgstr ""
-"Saring berkas Anda dengan wildcard. Pisahkan beberapa pola dengan spasi."
+msgstr "Filter daftar dokumen menggunakan teks yang dimasukkan. Pisahkan beberapa filter dengan spasi."
 
 #: data/geany.glade:8461
 msgid "Documents"
@@ -2226,13 +2205,10 @@ msgid "File _patterns:"
 msgstr "_Pola berkas:"
 
 #: data/geany.glade:8848
-#, fuzzy
 msgid ""
 "Space separated list of file patterns used for the Find in Files dialog "
 "(e.g. *.c *.h)"
-msgstr ""
-"Daftar pola berkas yang dipisahkan oleh tanda spasi digunakan untuk dialog "
-"cari di berkas (contoh *.c *.h)"
+msgstr "Daftar pola berkas yang dipisahkan spasi untuk dialog Cari di Berkas (mis. *.c *.h)"
 
 #: data/geany.glade:8882 src/project.c:232
 msgid ""
@@ -2406,9 +2382,7 @@ msgstr "Lisensi"
 msgid ""
 "License text could not be found, please visit http://www.gnu.org/licenses/"
 "gpl-2.0.txt to view it online."
-msgstr ""
-"Naskah lisensi tidak ditemukan, silakan kunjungi http://www.gnu.org/licenses/"
-"gpl-2.0.txt untuk membacanya secara online."
+msgstr "Teks lisensi tidak ditemukan. Kunjungi http://www.gnu.org/licenses/gpl-2.0.txt untuk melihatnya secara online."
 
 #: src/build.c:726
 msgid "Process failed, no working directory"
@@ -2447,9 +2421,7 @@ msgstr ""
 msgid ""
 "Cannot execute build command \"%s\": %s. Check the Terminal setting in "
 "Preferences"
-msgstr ""
-"Tidak bisa mengeksekusi perintah bangun \"%s\": %s. Periksalah pengaturan "
-"Terminalnya pada Preferensi."
+msgstr "Tidak dapat mengeksekusi perintah build \"%s\": %s. Periksa pengaturan Terminal di Preferensi"
 
 #: src/build.c:1042
 msgid "Compilation failed."
@@ -2460,10 +2432,9 @@ msgid "Compilation finished successfully."
 msgstr "Kompilasi sukses."
 
 #: src/build.c:1216
-#, fuzzy, c-format
+#, c-format
 msgid "Enter custom text to append to the command \"%s\":"
-msgstr ""
-"Masukkan teks di sini, semua teks yang dimasukkan akan disisipkan ke command."
+msgstr "Masukkan teks khusus untuk ditambahkan ke perintah \"%s\":"
 
 #: src/build.c:1303
 msgid "_Next Error"
@@ -2495,8 +2466,7 @@ msgstr ""
 
 #: src/build.c:1607
 msgid "Compile the current file with Make"
-msgstr ""
-"Build berkas yang sekarang sedang ditampilkan dengan menggunakan command Make"
+msgstr "Kompilasi berkas saat ini dengan Make"
 
 #: src/build.c:1626
 #, c-format
@@ -2521,7 +2491,7 @@ msgstr "Command"
 
 #: src/build.c:1786
 msgid "Working directory"
-msgstr "Working directory"
+msgstr "Direktori kerja"
 
 #: src/build.c:1787
 msgid "Reset"
@@ -2602,12 +2572,11 @@ msgstr[0] "%d berkas tersimpan."
 
 #: src/callbacks.c:353
 msgid "Changes detected, reloading all will lose any changes and history."
-msgstr ""
+msgstr "Perubahan terdeteksi, memuat ulang semua akan menghilangkan perubahan dan riwayat."
 
 #: src/callbacks.c:354
-#, fuzzy
 msgid "Are you sure you want to reload all files?"
-msgstr "Yakin mau me-reload '%s'?"
+msgstr "Anda yakin ingin memuat ulang semua berkas?"
 
 #: src/callbacks.c:1035 src/keybindings.c:570
 msgid "Go to Line"
@@ -2823,14 +2792,14 @@ msgid "Could not open file %s (%s)"
 msgstr "Tidak bisa membuka berkas %s (%s)"
 
 #: src/document.c:1001
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to load file \"%s\" as %s: %s."
-msgstr "Gagal membuka URI \"%s\": %s"
+msgstr "Gagal memuat berkas \"%s\" sebagai %s: %s."
 
 #: src/document.c:1004
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to load file \"%s\": %s."
-msgstr "Gagal membuka URI \"%s\": %s"
+msgstr "Gagal memuat berkas \"%s\": %s."
 
 #: src/document.c:1014
 #, c-format
@@ -2917,7 +2886,7 @@ msgstr "Pembatalan sejarah akan hilang."
 #: src/document.c:1650
 #, c-format
 msgid "Are you sure you want to reload '%s'?"
-msgstr "Yakin mau me-reload '%s'?"
+msgstr "Anda yakin ingin memuat ulang '%s'?"
 
 #: src/document.c:1756
 msgid "Error renaming file."
@@ -2928,9 +2897,7 @@ msgstr "Kesalahan dalam mengganti nama berkas."
 msgid ""
 "An error occurred while converting the file from UTF-8 in \"%s\". The file "
 "remains unsaved."
-msgstr ""
-"Sebuah kesalahan terjadi ketika mengkonversi berkas dari UTF-8 pada \"%s\". "
-"Berkas tetap tidak tersimpan."
+msgstr "Terjadi kesalahan saat mengonversi berkas dari UTF-8 pada \"%s\". Berkas tetap tidak tersimpan."
 
 #: src/document.c:1897
 #, c-format
@@ -2972,7 +2939,7 @@ msgstr "Berkas '%s' pada hardisk lebih baru daripada yang ada di buffer."
 
 #: src/document.c:2054 src/document.c:3684
 msgid "Try to resave the file?"
-msgstr "Mau mencoba menyimpan-ulang berkas?"
+msgstr "Coba simpan ulang berkas?"
 
 #: src/document.c:2055 src/document.c:3685
 #, c-format
@@ -3023,7 +2990,7 @@ msgstr[0] "%s: menggantikan %d temuan dari \"%s\" menjadi \"%s\"."
 
 #: src/document.c:3627
 msgid "Do you want to reload it?"
-msgstr "Mau dibuka ulang?"
+msgstr "Anda ingin memuatnya ulang?"
 
 #: src/editor.c:4475
 msgid "Enter Tab Width"
@@ -3190,15 +3157,15 @@ msgstr "Timur Tengah"
 
 #: src/encodings.c:674
 msgid "Data contains NULs"
-msgstr ""
+msgstr "Data berisi karakter NUL"
 
 #: src/encodings.c:816
 msgid "Data contains NULs or the encoding is not supported"
-msgstr ""
+msgstr "Data berisi karakter NUL atau encoding tidak didukung"
 
 #: src/encodings.c:937
 msgid "Data contains NULs or is not valid UTF-8"
-msgstr ""
+msgstr "Data berisi karakter NUL atau bukan UTF-8 yang valid"
 
 #: src/filetypes.c:1240
 msgid "All Source"
@@ -3211,7 +3178,7 @@ msgstr "Semua berkas"
 #: src/filetypes.c:1330
 #, c-format
 msgid "Bad regex for filetype %s: %s"
-msgstr "Regex payah untuk tipe-berkas %s: %s"
+msgstr "Regex tidak valid untuk tipe berkas %s: %s"
 
 #: src/geany.h:49
 msgid "untitled"
@@ -3341,9 +3308,8 @@ msgid "Reload file"
 msgstr "Buka ulang berkas"
 
 #: src/keybindings.c:360
-#, fuzzy
 msgid "Reload all files"
-msgstr "Buka ulang berkas"
+msgstr "Muat ulang semua berkas"
 
 #: src/keybindings.c:362
 msgid "Re-open last closed tab"
@@ -3355,7 +3321,7 @@ msgstr "Tutup"
 
 #: src/keybindings.c:371
 msgid "New from Folder"
-msgstr ""
+msgstr "Baru dari Folder"
 
 #: src/keybindings.c:383
 msgid "Undo"
@@ -3615,7 +3581,7 @@ msgstr "Lompat ke Bagian Kata Setelahnya"
 
 #: src/keybindings.c:605
 msgid "Toggle All Additional Widgets"
-msgstr "Toggle All Additional Widgets"
+msgstr "Tampilkan/Sembunyikan Semua Widget Tambahan"
 
 #: src/keybindings.c:608
 msgid "Fullscreen"
@@ -3623,11 +3589,11 @@ msgstr "Layar penuh"
 
 #: src/keybindings.c:610
 msgid "Toggle Messages Window"
-msgstr "Toggle Messages Window"
+msgstr "Tampilkan/Sembunyikan Jendela Pesan"
 
 #: src/keybindings.c:613
 msgid "Toggle Sidebar"
-msgstr "Toggle Sidebar"
+msgstr "Tampilkan/Sembunyikan Sidebar"
 
 #: src/keybindings.c:615
 msgid "Zoom In"
@@ -3643,55 +3609,55 @@ msgstr "Pembesaran Normal"
 
 #: src/keybindings.c:624
 msgid "Switch to Editor"
-msgstr "Switch to Editor"
+msgstr "Beralih ke Editor"
 
 #: src/keybindings.c:626
 msgid "Switch to Search Bar"
-msgstr "Switch to Search Bar"
+msgstr "Beralih ke Bilah Pencarian"
 
 #: src/keybindings.c:628
 msgid "Switch to Message Window"
-msgstr "Switch to Message Window"
+msgstr "Beralih ke Jendela Pesan"
 
 #: src/keybindings.c:630
 msgid "Switch to Compiler"
-msgstr "Switch to Compiler"
+msgstr "Beralih ke Kompiler"
 
 #: src/keybindings.c:632
 msgid "Switch to Messages"
-msgstr "Switch to Messages"
+msgstr "Beralih ke Pesan"
 
 #: src/keybindings.c:634
 msgid "Switch to Scribble"
-msgstr "Switch to Scribble"
+msgstr "Beralih ke Scribble"
 
 #: src/keybindings.c:636
 msgid "Switch to VTE"
-msgstr "Switch to VTE"
+msgstr "Beralih ke VTE"
 
 #: src/keybindings.c:638
 msgid "Switch to Sidebar"
-msgstr "Switch to Sidebar"
+msgstr "Beralih ke Sidebar"
 
 #: src/keybindings.c:640
 msgid "Switch to Sidebar Symbol List"
-msgstr "Switch to Sidebar Symbol List"
+msgstr "Beralih ke Daftar Simbol Sidebar"
 
 #: src/keybindings.c:642
 msgid "Switch to Sidebar Document List"
-msgstr "Switch to Sidebar Document List"
+msgstr "Beralih ke Daftar Dokumen Sidebar"
 
 #: src/keybindings.c:647
 msgid "Switch to left document"
-msgstr "Switch to left document"
+msgstr "Beralih ke dokumen kiri"
 
 #: src/keybindings.c:649
 msgid "Switch to right document"
-msgstr "Switch to right document"
+msgstr "Beralih ke dokumen kanan"
 
 #: src/keybindings.c:651
 msgid "Switch to last used document"
-msgstr "Switch to last used document"
+msgstr "Beralih ke dokumen terakhir digunakan"
 
 #: src/keybindings.c:654
 msgid "Move document left"
@@ -3711,11 +3677,11 @@ msgstr "Pindahkan dokumen ke belakang"
 
 #: src/keybindings.c:666
 msgid "Toggle Line wrapping"
-msgstr "Toggle Line wrapping"
+msgstr "Aktifkan/Nonaktifkan Bungkus Baris"
 
 #: src/keybindings.c:668
 msgid "Toggle Line breaking"
-msgstr "Toggle Line breaking"
+msgstr "Aktifkan/Nonaktifkan Penggal Baris"
 
 #: src/keybindings.c:676
 msgid "Replace spaces with tabs"
@@ -3801,7 +3767,7 @@ msgstr ""
 
 #: src/keyfile.c:1397
 msgid "Failed to load one or more session files."
-msgstr "Gagal mengangkat satu atau lebih berkas sesi."
+msgstr "Gagal memuat satu atau lebih berkas sesi."
 
 #: src/libmain.c:121
 msgid ""
@@ -3874,7 +3840,7 @@ msgstr "Jangan membuat data pelengkapan otomatis (lihat dokumentasi)"
 
 #: src/libmain.c:135
 msgid "Don't load plugins"
-msgstr "Jangan mengangkat plugin"
+msgstr "Jangan muat plugin"
 
 #: src/libmain.c:137
 msgid "Print Geany's installation prefix"
@@ -3886,11 +3852,11 @@ msgstr "Buka seluruh BERKAS pada mode hanya-baca (lihat dokumentasi)"
 
 #: src/libmain.c:139
 msgid "Don't load the previous session's files"
-msgstr "Jangan mengangkat sesi berkas sebelumnya"
+msgstr "Jangan muat berkas sesi sebelumnya"
 
 #: src/libmain.c:141
 msgid "Don't load terminal support"
-msgstr "Jangan mengangkat dukungan terminal"
+msgstr "Jangan muat dukungan terminal"
 
 #: src/libmain.c:142
 msgid "Use FILE as the dynamically-linked VTE library"
@@ -3945,9 +3911,7 @@ msgstr "Direktori konfigurasi Anda berhasil dipindahkan dari \"%s\" ke \"%s\"."
 msgid ""
 "Your old configuration directory \"%s\" could not be moved to \"%s\" (%s). "
 "Please move manually the directory to the new location."
-msgstr ""
-"Direktori konfigurasi lama Anda \"%s\" tidak dapat dipindahkan ke \"%s\" "
-"(%s). Mohon pindahkan direktori tersebut ke lokasi baru secara manual."
+msgstr "Direktori konfigurasi lama Anda \"%s\" tidak dapat dipindahkan ke \"%s\" (%s). Pindahkan direktori tersebut ke lokasi baru secara manual."
 
 #: src/libmain.c:799
 #, c-format
@@ -3977,7 +3941,7 @@ msgstr ""
 
 #: src/libmain.c:1429
 msgid "Do you really want to quit?"
-msgstr "Serius mau keluar?"
+msgstr "Anda yakin ingin keluar?"
 
 #: src/libmain.c:1467
 msgid "Configuration files reloaded."
@@ -4079,27 +4043,23 @@ msgid "Plugins"
 msgstr "Plugin"
 
 #: src/plugins.c:1895
-#, fuzzy
 msgid "Choose which plugins to load:"
-msgstr "Pilih plugin mana yang akan dijalankan ketika startup:"
+msgstr "Pilih plugin yang akan dimuat:"
 
 #: src/plugins.c:1989
 #, c-format
 msgid ""
 "Proxy plugin '%s' extension '%s' starts with a dot. Please fix your proxy "
 "plugin."
-msgstr ""
-"Plugin proxy  '%s' ekstensi '%s' dimulai dengan titik. Silakan perbaiki "
-"plugin proxy-mu."
+msgstr "Plugin proxy '%s' memiliki ekstensi '%s' yang diawali dengan titik. Perbaiki plugin proxy Anda."
 
 #: src/pluginutils.c:426
 msgid "Configure Plugins"
 msgstr "Konfigurasi Plugin"
 
 #: src/prefs.c:184
-#, fuzzy
 msgid "Assign Keybinding"
-msgstr "Keybinding"
+msgstr "Tetapkan Pintasan Tombol"
 
 #: src/prefs.c:191
 #, c-format
@@ -4174,7 +4134,7 @@ msgstr ""
 
 #: src/prefs.c:1892
 msgid "Not configurable on Windows (the system default browser is used)."
-msgstr ""
+msgstr "Tidak dapat dikonfigurasi di Windows (menggunakan browser bawaan sistem)."
 
 #: src/printing.c:162
 #, c-format
@@ -4211,9 +4171,7 @@ msgstr "Mencetak %s gagal (%s)."
 
 #: src/printing.c:592
 msgid "Please set a print command in the preferences dialog first."
-msgstr ""
-"Mohon mengatur sebuah perintah untuk mencetak di kotak dialog preferensi "
-"terlebih dahulu."
+msgstr "Atur perintah cetak di dialog preferensi terlebih dahulu."
 
 #: src/printing.c:600
 #, c-format
@@ -4382,9 +4340,7 @@ msgstr "G_unakan ekspresi regular"
 msgid ""
 "Use Perl-like regular expressions. For detailed information about using "
 "regular expressions, please refer to the manual."
-msgstr ""
-"Gunakan regex yang berbasiskan perl. Untuk informasi lebih lengkap tentang "
-"penggunaan regex, silakan membaca dokumentasi terkait."
+msgstr "Gunakan ekspresi reguler bergaya Perl. Untuk informasi rinci tentang penggunaan ekspresi reguler, lihat manual."
 
 #: src/search.c:322
 msgid "Use _escape sequences"
@@ -4513,11 +4469,8 @@ msgstr ""
 "Custom: menentukan pola berkas secara manual"
 
 #: src/search.c:946
-#, fuzzy
 msgid "Space separated list of file patterns (e.g. *.c *.h)"
-msgstr ""
-"Daftar pola berkas yang dipisahkan oleh tanda spasi digunakan untuk dialog "
-"cari di berkas (contoh *.c *.h)"
+msgstr "Daftar pola berkas yang dipisahkan spasi (mis. *.c *.h)"
 
 #: src/search.c:958
 msgid "_Directory:"
@@ -4541,7 +4494,7 @@ msgstr "Bal_ik hasil pencarian"
 
 #: src/search.c:1020
 msgid "Invert the sense of matching, to select non-matching lines"
-msgstr "Balikkan sensi kecocokan, untuk memilih baris tak cocok"
+msgstr "Balikkan hasil pencocokan untuk memilih baris yang tidak cocok"
 
 #: src/search.c:1037
 msgid "E_xtra options:"
@@ -4569,16 +4522,15 @@ msgstr "Mengganti %u item yang ditemukan pada %u dokumen."
 #: src/search.c:1544
 msgid ""
 "This operation will modify all open files which contain the text to replace."
-msgstr ""
+msgstr "Operasi ini akan mengubah semua berkas terbuka yang berisi teks untuk diganti."
 
 #: src/search.c:1545
 msgid "Are you sure to replace in the whole session?"
-msgstr ""
+msgstr "Anda yakin ingin mengganti di seluruh sesi?"
 
 #: src/search.c:1721
-#, fuzzy
 msgid "Invalid directory for Find in Files."
-msgstr "Direktori tidak valid untuk fitur cari di berkas."
+msgstr "Direktori tidak valid untuk Cari di Berkas."
 
 #: src/search.c:1726
 msgid "No text to find."
@@ -4712,7 +4664,7 @@ msgstr "Termuat %s berkas tag '%s'."
 #: src/symbols.c:1373
 #, c-format
 msgid "Could not load tags file '%s'."
-msgstr "Tidak dapat mengangkat berkas tag '%s'."
+msgstr "Tidak dapat memuat berkas tag '%s'."
 
 #: src/symbols.c:1791
 #, c-format
@@ -4734,21 +4686,19 @@ msgstr "Urutkan berdasarkan _Kemunculan"
 
 #: src/symbols.c:2249
 msgid "_Group by Type"
-msgstr ""
+msgstr "Kelompokkan berdasarkan _Tipe"
 
 #: src/templates.c:82
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to convert template file \"%s\" to UTF-8: %s"
-msgstr "Gagal mengkonversi berkas template \"%s\" ke UTF-8"
+msgstr "Gagal mengonversi berkas templat \"%s\" ke UTF-8: %s"
 
 #: src/templates.c:654
 #, c-format
 msgid ""
 "Cannot execute template command \"%s\". Hint: incorrect paths in the command "
 "are a common cause of errors. Error: %s."
-msgstr ""
-"Tidak dapat mengeksekusi templat perintah \"%s\". Petunjuk: kesalahan lokasi "
-"pada perintah adalah penyebab umum pada galat. Galat: %s."
+msgstr "Tidak dapat mengeksekusi perintah templat \"%s\". Petunjuk: jalur yang salah pada perintah adalah penyebab umum kesalahan. Kesalahan: %s."
 
 #: src/toolbar.c:57
 msgid "Save the current file"
@@ -4999,31 +4949,26 @@ msgid "H_ide Sidebar"
 msgstr "Sembunyikan Panel Samp_ing"
 
 #: src/sidebar.c:1280
-#, fuzzy
 msgid "D_ocuments Only"
-msgstr "Dokumen"
+msgstr "Hanya _Dokumen"
 
 #: src/sidebar.c:1281
 msgid "Show _Paths"
 msgstr "Tampilkan _Lokasi"
 
 #: src/sidebar.c:1282
-#, fuzzy
 msgid "Show _Tree"
-msgstr "Tampilkan _Toolbar"
+msgstr "Tampilkan _Pohon"
 
 #: src/sidebar.c:1335 plugins/filebrowser.c:674
 msgid "_Find in Files..."
 msgstr "_Cari di Berkas..."
 
 #: src/ui_utils.c:62
-#, fuzzy
 msgid ""
 "line: %l / %L\t col: %c\t sel: %s\t %w      %t      %mEOL: %M      encoding: "
 "%e      filetype: %f      scope: %S"
-msgstr ""
-"baris: %l / %L\t kol: %c\t sel: %s\t %w      %t      %mmode: %M      "
-"encoding: %e      tipe-berkas: %f      scope: %S"
+msgstr "baris: %l / %L\t kol: %c\t sel: %s\t %w      %t      %mEOL: %M      encoding: %e      tipe berkas: %f      scope: %S"
 
 #. Translators: L = lines
 #: src/ui_utils.c:238
@@ -5126,14 +5071,10 @@ msgid "Custom Date Format"
 msgstr "Format Tanggal Custom"
 
 #: src/ui_utils.c:715
-#, fuzzy
 msgid ""
 "Custom date format (see https://docs.gtk.org/glib/"
 "method.DateTime.format.html):"
-msgstr ""
-"Masukkan format tanggal dan waktu sesuai selera. Anda bisa memakai "
-"conversion specifier apapun yang dapat digunakan juga pada fungsi strftime "
-"ANSI C."
+msgstr "Format tanggal khusus (lihat https://docs.gtk.org/glib/method.DateTime.format.html):"
 
 #: src/ui_utils.c:735
 msgid "Date format string could not be converted (possibly too long)."
@@ -5145,9 +5086,8 @@ msgid "_Set Custom Date Format"
 msgstr "_Tetapkan Format Tanggal Custom"
 
 #: src/ui_utils.c:1973
-#, fuzzy
 msgid "Select Project Base Path"
-msgstr "Pilih Lokasi Dasar Proyek"
+msgstr "Pilih Jalur Dasar Proyek"
 
 #: src/ui_utils.c:1994
 msgid "Select Folder"
@@ -5178,13 +5118,10 @@ msgid "Select Browser"
 msgstr "Pilih Browser"
 
 #: src/utils.c:100
-#, fuzzy
 msgid ""
 "Failed to spawn the configured browser command. Please enter a valid command "
 "or leave it empty in order to spawn the system default browser."
-msgstr ""
-"Gagal mengangkat perintah browser yang terkonfigurasi. Tolong perbaiki atau "
-"masukkan yang lain."
+msgstr "Gagal menjalankan perintah browser yang dikonfigurasi. Masukkan perintah yang valid atau biarkan kosong untuk menjalankan browser bawaan sistem."
 
 #: src/utils.c:365
 msgid "Windows (CRLF)"
@@ -5213,17 +5150,17 @@ msgstr "LF"
 #: src/utils.c:2542
 #, c-format
 msgid "Unknown placeholder \"%%%c\" in \"%s\""
-msgstr ""
+msgstr "Placeholder \"%%%c\" tidak dikenal dalam \"%s\""
 
 #: src/utils.c:2583
-#, fuzzy, c-format
+#, c-format
 msgid "failed to substitute %%%c: document has no path"
-msgstr "gagal mengganti %%p, tidak ada proyek yang aktif"
+msgstr "gagal mengganti %%%c: dokumen tidak memiliki jalur"
 
 #: src/utils.c:2593
 #, c-format
 msgid "no project active, %%p is substituted as %%d"
-msgstr ""
+msgstr "tidak ada proyek aktif, %%p diganti dengan %%d"
 
 #: src/vte.c:570
 #, c-format
@@ -5305,7 +5242,7 @@ msgstr "Struct"
 #: src/tagmanager/tm_parser.c:93 src/tagmanager/tm_parser.c:359
 #: src/tagmanager/tm_parser.c:450 src/tagmanager/tm_parser.c:937
 msgid "Typedefs / Enums"
-msgstr "Typedefs / Enums"
+msgstr "Typedef / Enum"
 
 #: src/tagmanager/tm_parser.c:94 src/tagmanager/tm_parser.c:140
 #: src/tagmanager/tm_parser.c:279 src/tagmanager/tm_parser.c:360
@@ -5351,7 +5288,7 @@ msgstr "Metode"
 #: src/tagmanager/tm_parser.c:997 src/tagmanager/tm_parser.c:1046
 #: src/tagmanager/tm_parser.c:1093
 msgid "Enums"
-msgstr "Enums"
+msgstr "Enum"
 
 #: src/tagmanager/tm_parser.c:139
 msgid "Targets"
@@ -5383,7 +5320,6 @@ msgid "Environment"
 msgstr "Environment"
 
 #: src/tagmanager/tm_parser.c:232
-#, fuzzy
 msgid "Part"
 msgstr "Bagian"
 
@@ -5403,41 +5339,39 @@ msgstr "Subseksi"
 
 #: src/tagmanager/tm_parser.c:236 src/tagmanager/tm_parser.c:610
 msgid "Subsubsection"
-msgstr "Subseksi"
+msgstr "Subsubseksi"
 
 #: src/tagmanager/tm_parser.c:237
 msgid "Bibitem"
-msgstr ""
+msgstr "Bibitem"
 
 #: src/tagmanager/tm_parser.c:260
 msgid "Articles"
-msgstr ""
+msgstr "Artikel"
 
 #: src/tagmanager/tm_parser.c:261
-#, fuzzy
 msgid "Book Chapters"
-msgstr "Bab"
+msgstr "Bab Buku"
 
 #: src/tagmanager/tm_parser.c:262
 msgid "Books & Conference Proceedings"
-msgstr ""
+msgstr "Buku dan Prosiding Konferensi"
 
 #: src/tagmanager/tm_parser.c:263
 msgid "Conference Papers"
-msgstr ""
+msgstr "Makalah Konferensi"
 
 #: src/tagmanager/tm_parser.c:264
 msgid "Theses"
-msgstr ""
+msgstr "Tesis"
 
 #: src/tagmanager/tm_parser.c:265
-#, fuzzy
 msgid "Strings"
-msgstr "Pengaturan"
+msgstr "String"
 
 #: src/tagmanager/tm_parser.c:266
 msgid "Unpublished"
-msgstr ""
+msgstr "Belum Diterbitkan"
 
 #: src/tagmanager/tm_parser.c:280
 msgid "Defines"
@@ -5533,9 +5467,8 @@ msgid "Functions / Procedures"
 msgstr "Fungsi / Prosedur"
 
 #: src/tagmanager/tm_parser.c:491
-#, fuzzy
 msgid "Variables / Signals / Ports"
-msgstr "Variabel / Sinyal"
+msgstr "Variabel / Sinyal / Port"
 
 #: src/tagmanager/tm_parser.c:492
 msgid "Processes / Blocks / Components"
@@ -5546,14 +5479,12 @@ msgid "Type constructors"
 msgstr "Tipe constructor"
 
 #: src/tagmanager/tm_parser.c:605
-#, fuzzy
 msgid "Title"
-msgstr "tanpa judul"
+msgstr "Judul"
 
 #: src/tagmanager/tm_parser.c:606
-#, fuzzy
 msgid "Subtitle"
-msgstr "tanpa judul"
+msgstr "Subjudul"
 
 #: src/tagmanager/tm_parser.c:627
 msgid "Anchors"
@@ -5588,34 +5519,28 @@ msgid "Blocks"
 msgstr "Blok"
 
 #: src/tagmanager/tm_parser.c:752
-#, fuzzy
 msgid "Chapters"
 msgstr "Bab"
 
 #: src/tagmanager/tm_parser.c:754
-#, fuzzy
 msgid "Subsections"
 msgstr "Subseksi"
 
 #: src/tagmanager/tm_parser.c:755
-#, fuzzy
 msgid "Subsubsections"
-msgstr "Subseksi"
+msgstr "Subsubseksi"
 
 #: src/tagmanager/tm_parser.c:756
-#, fuzzy
 msgid "Level 4 sections"
-msgstr "Operasi Penyimpanan"
+msgstr "Seksi level 4"
 
 #: src/tagmanager/tm_parser.c:757
-#, fuzzy
 msgid "Level 5 sections"
-msgstr "Operasi Penyimpanan"
+msgstr "Seksi level 5"
 
 #: src/tagmanager/tm_parser.c:790
-#, fuzzy
 msgid "Instances"
-msgstr "Inheritance"
+msgstr "Instance"
 
 #: src/tagmanager/tm_parser.c:792
 msgid "Functions / Tasks"
@@ -5623,25 +5548,23 @@ msgstr "Fungsi / Tugas"
 
 #: src/tagmanager/tm_parser.c:794
 msgid "Parameters / Constants"
-msgstr ""
+msgstr "Parameter / Konstanta"
 
 #: src/tagmanager/tm_parser.c:795
-#, fuzzy
 msgid "Ports"
-msgstr "Impor"
+msgstr "Port"
 
 #: src/tagmanager/tm_parser.c:796
 msgid "Signals"
-msgstr ""
+msgstr "Sinyal"
 
 #: src/tagmanager/tm_parser.c:802
 msgid "Structs / Unions / Enums"
-msgstr ""
+msgstr "Struct / Union / Enum"
 
 #: src/tagmanager/tm_parser.c:803
-#, fuzzy
 msgid "Typedefs"
-msgstr "Tipe"
+msgstr "Typedef"
 
 #: src/tagmanager/tm_parser.c:858
 msgid "Program"
@@ -5684,9 +5607,8 @@ msgid "Section Level 4"
 msgstr "Bagian Level 4"
 
 #: src/tagmanager/tm_parser.c:901
-#, fuzzy
 msgid "Section Level 5"
-msgstr "Bagian Level 1"
+msgstr "Bagian Level 5"
 
 #: src/tagmanager/tm_parser.c:911
 msgid "Parts"
@@ -5709,42 +5631,36 @@ msgid "Implementations"
 msgstr "Implementasi"
 
 #: src/tagmanager/tm_parser.c:1017
-#, fuzzy
 msgid "Fields"
-msgstr "Menuju Field"
+msgstr "Field"
 
 #: src/tagmanager/tm_parser.c:1021
-#, fuzzy
 msgid "Unknowns"
-msgstr "tak diketahui"
+msgstr "Tidak Diketahui"
 
 #: src/tagmanager/tm_parser.c:1127
-#, fuzzy
 msgid "Packages"
 msgstr "Paket"
 
 #: src/tagmanager/tm_parser.c:1130
 msgid "Tasks"
-msgstr ""
+msgstr "Tugas"
 
 #: src/tagmanager/tm_parser.c:1154
-#, fuzzy
 msgid "Regions"
-msgstr "Seksi"
+msgstr "Region"
 
 #: src/tagmanager/tm_parser.c:1171
-#, fuzzy
 msgid "Packages / Modules"
-msgstr "Paket"
+msgstr "Paket / Modul"
 
 #: src/tagmanager/tm_parser.c:1172
-#, fuzzy
 msgid "Classes / Roles"
-msgstr "Class"
+msgstr "Kelas / Peran"
 
 #: src/tagmanager/tm_parser.c:1173
 msgid "Grammars"
-msgstr ""
+msgstr "Grammar"
 
 #: src/tagmanager/tm_parser.c:1175
 msgid "Subroutines"
@@ -5752,44 +5668,39 @@ msgstr "Subrutin"
 
 #: src/tagmanager/tm_parser.c:1176
 msgid "Rules / Tokens"
-msgstr ""
+msgstr "Aturan / Token"
 
 #: src/tagmanager/tm_parser.c:1217
-#, fuzzy
 msgid "Words"
-msgstr "Kata:"
+msgstr "Kata"
 
 #: src/tagmanager/tm_parser.c:1234
-#, fuzzy
 msgid "Projects"
 msgstr "Proyek"
 
 #: src/tagmanager/tm_parser.c:1237
 msgid "Subdirs"
-msgstr ""
+msgstr "Subdirektori"
 
 #: src/tagmanager/tm_parser.c:1238
-#, fuzzy
 msgid "Build Targets"
-msgstr "Target"
+msgstr "Target Build"
 
 #: src/tagmanager/tm_parser.c:1239
-#, fuzzy
 msgid "Custom Targets"
-msgstr "Teks Bebas"
+msgstr "Target Khusus"
 
 #: src/tagmanager/tm_parser.c:1240
 msgid "Benchmark Targets"
-msgstr ""
+msgstr "Target Benchmark"
 
 #: src/tagmanager/tm_parser.c:1241
-#, fuzzy
 msgid "Run Targets"
-msgstr "Target"
+msgstr "Target Eksekusi"
 
 #: src/tagmanager/tm_parser.c:1242
 msgid "Tests"
-msgstr ""
+msgstr "Pengujian"
 
 #: src/tagmanager/tm_parser.c:1255
 msgid "Mixins"
@@ -5797,25 +5708,23 @@ msgstr "Mixins"
 
 #: src/tagmanager/tm_parser.c:1259
 msgid "Placeholders"
-msgstr ""
+msgstr "Placeholder"
 
 #: src/tagmanager/tm_parser.c:1272
-#, fuzzy
 msgid "Resources"
-msgstr "Basis sumber:"
+msgstr "Sumber Daya"
 
 #: src/tagmanager/tm_parser.c:1275
-#, fuzzy
 msgid "Variable"
 msgstr "Variabel"
 
 #: src/tagmanager/tm_parser.c:1276
 msgid "Providers"
-msgstr ""
+msgstr "Penyedia"
 
 #: src/tagmanager/tm_parser.c:1277
 msgid "Outputs"
-msgstr ""
+msgstr "Keluaran"
 
 #: plugins/classbuilder.c:34
 msgid "Class Builder"
@@ -6196,63 +6105,60 @@ msgstr ""
 #: plugins/saveactions.c:217
 #, c-format
 msgid "Backup Copy: Directory could not be created (%s)."
-msgstr "Copy-an Backup: Direktori tidak bisa dibuat (%s)."
+msgstr "Salinan Cadangan: Direktori tidak dapat dibuat (%s)."
 
 #: plugins/saveactions.c:248
 #, c-format
 msgid "Backup Copy: File could not be read (%s)."
-msgstr "Copy-an Backup: Berkas tidak bisa dibaca (%s)."
+msgstr "Salinan Cadangan: Berkas tidak dapat dibaca (%s)."
 
 #: plugins/saveactions.c:273
 #, c-format
 msgid "Backup Copy: File could not be saved (%s)."
-msgstr "Copy-an Backup: Berkas tidak bisa disimpan (%s)."
+msgstr "Salinan Cadangan: Berkas tidak dapat disimpan (%s)."
 
 #: plugins/saveactions.c:332
-#, fuzzy, c-format
+#, c-format
 msgid "Instant Save filename could not be generated (%s)."
-msgstr "Proyek tidak bisa ditulis (%s)."
+msgstr "Nama berkas Simpan Instan tidak dapat dibuat (%s)."
 
 #: plugins/saveactions.c:439 plugins/saveactions.c:1225
-#, fuzzy
 msgid ""
 "Persistent untitled document directory does not exist or is not writable."
-msgstr "Direktori backup tidak ada atau tidak bisa ditulis."
+msgstr "Direktori dokumen tanpa judul persisten tidak ada atau tidak dapat ditulis."
 
 #: plugins/saveactions.c:507
-#, fuzzy
 msgid "_Don't save (discard)"
-msgstr "_Jangan simpan"
+msgstr "_Jangan simpan (buang)"
 
 #: plugins/saveactions.c:529
-#, fuzzy, c-format
+#, c-format
 msgid "Untitled document %s is not saved."
-msgstr "Berkas '%s' tidak tersimpan."
+msgstr "Dokumen tanpa judul %s belum disimpan."
 
 #: plugins/saveactions.c:530
-#, fuzzy
 msgid "Do you want to save it?"
-msgstr "Mau dibuka ulang?"
+msgstr "Anda ingin menyimpannya?"
 
 #: plugins/saveactions.c:559 plugins/saveactions.c:605
-#, fuzzy, c-format
+#, c-format
 msgid "Untitled document file %s was deleted"
-msgstr "Printing of file %s was cancelled."
+msgstr "Berkas dokumen tanpa judul %s telah dihapus"
 
 #: plugins/saveactions.c:622
 msgid "Persistent untitled document directory not found"
-msgstr ""
+msgstr "Direktori dokumen tanpa judul persisten tidak ditemukan"
 
 #: plugins/saveactions.c:817
 #, c-format
 msgid "Empty untitled document file %s was deleted"
-msgstr ""
+msgstr "Berkas dokumen tanpa judul kosong %s telah dihapus"
 
 #: plugins/saveactions.c:875
 #, c-format
 msgid "Autosave: Saved %d file automatically."
 msgid_plural "Autosave: Saved %d files automatically."
-msgstr[0] "Simpan Otomatis: Menyimpan berkas %d secara otomatis."
+msgstr[0] "Simpan Otomatis: %d berkas disimpan secara otomatis."
 
 #: plugins/saveactions.c:1077 plugins/saveactions.c:1081
 msgid "Select Directory"
@@ -6260,12 +6166,11 @@ msgstr "Pilih Direktori"
 
 #: plugins/saveactions.c:1173
 msgid "Backup directory does not exist or is not writable."
-msgstr "Direktori backup tidak ada atau tidak bisa ditulis."
+msgstr "Direktori cadangan tidak ada atau tidak dapat ditulis."
 
 #: plugins/saveactions.c:1194
-#, fuzzy
 msgid "Instantsave directory does not exist or is not writable."
-msgstr "Direktori backup tidak ada atau tidak bisa ditulis."
+msgstr "Direktori Simpan Instan tidak ada atau tidak dapat ditulis."
 
 #: plugins/saveactions.c:1343
 msgid "Auto Save"
@@ -6301,70 +6206,58 @@ msgstr "Simpan semua berkas yang terbuka (_V)"
 
 #: plugins/saveactions.c:1409
 msgid "Backup Copy"
-msgstr "Salinan Backup"
+msgstr "Salinan Cadangan"
 
 #: plugins/saveactions.c:1419
 msgid "_Directory to save backup files in:"
-msgstr "_Direktori untuk menyimpan berkas backup:"
+msgstr "_Direktori untuk menyimpan berkas cadangan:"
 
 #: plugins/saveactions.c:1442
-#, fuzzy
 msgid ""
 "Date/_Time format for backup files (see https://docs.gtk.org/glib/"
 "method.DateTime.format.html):"
-msgstr ""
-"Masukkan format tanggal dan waktu sesuai selera. Anda bisa memakai "
-"conversion specifier apapun yang dapat digunakan juga pada fungsi strftime "
-"ANSI C."
+msgstr "Format tanggal/_waktu untuk berkas cadangan (lihat https://docs.gtk.org/glib/method.DateTime.format.html):"
 
 #: plugins/saveactions.c:1455
 msgid "Directory _levels to include in the backup destination:"
-msgstr "_Level direktori yang dimasukkan dalam target backup:"
+msgstr "_Level direktori yang disertakan dalam tujuan cadangan:"
 
 #: plugins/saveactions.c:1482
-#, fuzzy
 msgid "Untitled Document Save"
-msgstr "Cari Penggunaan Dokumen"
+msgstr "Penyimpanan Dokumen Tanpa Judul"
 
 #: plugins/saveactions.c:1495
-#, fuzzy
 msgid "Instant Save After Creation"
-msgstr "Simpan Cepat"
+msgstr "Simpan Instan Setelah Dibuat"
 
 #: plugins/saveactions.c:1505
-#, fuzzy, c-format
+#, c-format
 msgid "_Directory to save files in (leave empty to use the default: %s):"
-msgstr ""
-"Directory to run Make All from. Leave blank to use the default command."
+msgstr "_Direktori untuk menyimpan berkas (biarkan kosong untuk menggunakan bawaan: %s):"
 
 #: plugins/saveactions.c:1531
 msgid "<i>The plugin will not delete the files created in this directory.</i>"
-msgstr ""
+msgstr "<i>Plugin ini tidak akan menghapus berkas yang dibuat di direktori ini.</i>"
 
 #: plugins/saveactions.c:1541
-#, fuzzy
 msgid "Persistent Untitled Documents"
-msgstr "Cetak dokumen"
+msgstr "Dokumen Tanpa Judul Persisten"
 
 #: plugins/saveactions.c:1550
-#, fuzzy
 msgid "_Directory to save persistent untitled documents in:"
-msgstr "_Direktori untuk menyimpan berkas backup:"
+msgstr "_Direktori untuk menyimpan dokumen tanpa judul persisten:"
 
 #: plugins/saveactions.c:1575
-#, fuzzy
 msgid "Untitled document save _interval:"
-msgstr "Tenggang waktu s_impan otomatis:"
+msgstr "_Interval penyimpanan dokumen tanpa judul:"
 
 #: plugins/saveactions.c:1587
-#, fuzzy
 msgid "milliseconds"
-msgstr "detik"
+msgstr "milidetik"
 
 #: plugins/saveactions.c:1597
-#, fuzzy
 msgid "Default _filetype to use for untitled documents:"
-msgstr "_Tipe-berkas yang digunakan untuk berkas yang baru dibuka:"
+msgstr "_Tipe berkas bawaan untuk dokumen tanpa judul:"
 
 #: plugins/splitwindow.c:33
 msgid "Split Window"
